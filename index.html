@@ -4,66 +4,78 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trường THPT Số 1 Tôn Đức Thắng - Đắk Lắk</title>
+  <link rel="icon" type="image/png" href="logo-truong.png">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font: 15px/1.6 "Segoe UI", Arial, sans-serif; color: #1e293b; background: #eef2ff; }
-    .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
-    #banner { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; padding: 28px 0 18px; box-shadow: 0 4px 16px rgba(30,58,138,.18); }
-    #banner h1 { font-size: 24px; letter-spacing: .3px; }
-    #banner p { color: #dbeafe; font-size: 14px; margin-top: 4px; }
+    body { font: 15px/1.68 "Segoe UI", Arial, sans-serif; color: #1e293b; background: #f1f5f9; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 18px; }
+    #banner { background: linear-gradient(135deg, #172554, #1d4ed8); color: #fff; padding: 24px 0 18px; box-shadow: 0 4px 18px rgba(23,37,84,.2); }
+    .head-row { display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+    .sub-kicker { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #93c5fd; font-weight: 600; }
+    #banner h1 { font-size: 24px; letter-spacing: .3px; margin-top: 2px; }
+    #banner p { color: #dbeafe; font-size: 14px; margin-top: 3px; }
+    .school-logo { width: 78px; height: 78px; border-radius: 50%; object-fit: cover; flex-shrink: 0; box-shadow: 0 4px 14px rgba(0,0,0,.28); background: #fff; }
     nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-    nav a { color: #fff; text-decoration: none; font-weight: 600; font-size: 13.5px; padding: 6px 13px; border-radius: 99px; background: rgba(255,255,255,.15); transition: .2s; }
-    nav a:hover { background: #ea580c; }
-    main { padding: 22px 0 26px; }
-    .card { background: #fff; border: 1px solid #dbeafe; border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; box-shadow: 0 4px 14px rgba(30,58,138,.05); }
-    .card h2 { color: #1e3a8a; font-size: 18px; border-left: 4px solid #ea580c; padding-left: 10px; margin-bottom: 12px; }
-    h3 { color: #1d4ed8; font-size: 15.5px; margin-bottom: 6px; }
-    .quote { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 9px 14px; border-radius: 0 8px 8px 0; font-style: italic; color: #1e3a8a; margin: 10px 0; }
-    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    nav a { color: #fff; text-decoration: none; font-weight: 600; font-size: 13.5px; padding: 6px 14px; border-radius: 99px; background: rgba(255,255,255,.14); transition: .2s; }
+    nav a:hover { background: #d97706; }
+    main { padding: 24px 0 28px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px 24px; margin-bottom: 18px; box-shadow: 0 2px 12px rgba(15,23,42,.04); }
+    .card h2 { color: #1e3a8a; font-size: 18.5px; border-left: 4px solid #d97706; padding-left: 11px; margin-bottom: 12px; }
+    .card p + p { margin-top: 10px; }
+    mark { background: #fef3c7; color: #92400e; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+    h3 { color: #1d4ed8; font-size: 15.5px; margin-bottom: 7px; }
+    .quote { background: #f8fafc; border-left: 4px solid #2563eb; padding: 10px 14px; border-radius: 0 8px 8px 0; font-style: italic; color: #1e3a8a; margin: 12px 0; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
     ol, ul { padding-left: 20px; }
-    li { margin-bottom: 4px; }
+    li { margin-bottom: 5px; }
     table { width: 100%; border-collapse: collapse; border-radius: 8px; overflow: hidden; }
     th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
     thead th { background: #1e3a8a; color: #fff; }
     tbody tr:nth-child(even) { background: #f8fafc; }
     figure { border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #f8fafc; }
     figure img { width: 100%; height: 340px; object-fit: cover; object-position: center 82%; display: block; }
-    figcaption { text-align: center; font-size: 13.5px; font-weight: 600; color: #1e3a8a; padding: 9px; background: #eff6ff; }
+    figcaption { text-align: center; font-size: 13.5px; font-weight: 600; color: #1e3a8a; padding: 9px; background: #f8fafc; }
     .yt-wrap { border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; background: #0f172a; }
     .yt-wrap video { width: 100%; max-height: 440px; display: block; }
     .yt-note { text-align: center; font-size: 13px; margin-top: 8px; color: #475569; }
     label { display: block; font-weight: 600; font-size: 13.5px; margin-bottom: 4px; }
     input[type="text"], input[type="email"], select { width: 100%; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
-    input:focus, select:focus { outline: 2px solid #3b82f6; border-color: transparent; }
+    input:focus, select:focus { outline: 2px solid #2563eb; border-color: transparent; }
     .checks { display: flex; gap: 14px; padding-top: 6px; }
     .checks label { font-weight: 400; display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
     .btns { display: flex; gap: 10px; margin-top: 14px; }
     button { padding: 9px 18px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; transition: .2s; }
     .btn-primary { background: #1e3a8a; color: #fff; }
-    .btn-primary:hover { background: #ea580c; }
+    .btn-primary:hover { background: #d97706; }
     .btn-ghost { background: #e2e8f0; color: #1e293b; }
-    footer { background: #0f172a; color: #cbd5e1; padding: 20px 0; font-size: 13.5px; }
+    footer { background: #0f172a; color: #cbd5e1; padding: 22px 0; font-size: 13.5px; }
     .foot-box { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
     .foot-info p { margin-bottom: 6px; }
     footer a { color: #93c5fd; text-decoration: none; font-weight: 600; }
     footer a:hover { color: #fdba74; }
     .map-corner { width: 290px; height: 170px; border: 2px solid rgba(147,197,253,.35); border-radius: 12px; flex-shrink: 0; background: #fff; }
-    @media (max-width: 680px) { .grid { grid-template-columns: 1fr; } .foot-box { flex-direction: column; text-align: center; } figure img { height: 230px; } }
+    @media (max-width: 680px) { .grid { grid-template-columns: 1fr; } .foot-box { flex-direction: column; text-align: center; } figure img { height: 230px; } .school-logo { width: 62px; height: 62px; } }
   </style>
 </head>
 <body>
   <header id="banner">
     <div class="wrap">
-      <h1>TRƯỜNG THPT SỐ 1 TÔN ĐỨC THẮNG</h1>
-      <p>Xã Tam Giang, huyện Krông Năng, tỉnh Đắk Lắk • "Đoàn kết – Kỷ cương – Sáng tạo"</p>
+      <div class="head-row">
+        <div>
+          <div class="sub-kicker">Sở Giáo dục và Đào tạo tỉnh Đắk Lắk</div>
+          <h1>TRƯỜNG THPT SỐ 1 TÔN ĐỨC THẮNG</h1>
+          <p>Xã Tam Giang, huyện Krông Năng, tỉnh Đắk Lắk • "Đoàn kết – Kỷ cương – Sáng tạo"</p>
+        </div>
+        <img src="logo-truong.png" alt="Logo Trường THPT Tôn Đức Thắng" class="school-logo">
+      </div>
       <nav>
         <a href="#gioi-thieu">Giới thiệu</a>
         <a href="#hoat-dong">Câu lạc bộ</a>
-        <a href="#thong-tin">Thông tin</a>
-        <a href="#hinh-anh">Hình ảnh 20/11</a>
+        <a href="#thong-tin">Thông tin chung</a>
+        <a href="#hinh-anh">Hoạt động 20/11</a>
         <a href="#video">Video trường</a>
-        <a href="#dang-ky">Đăng ký</a>
+        <a href="#dang-ky">Đăng ký CLB</a>
         <a href="#ban-do">Vị trí</a>
       </nav>
     </div>
@@ -71,54 +83,56 @@
 
   <main class="wrap">
     <section id="gioi-thieu" class="card">
-      <h2>1. Giới thiệu nhà trường</h2>
-      <p><strong>Trường THPT Số 1 Tôn Đức Thắng</strong> tọa lạc tại <mark>xã Tam Giang, huyện Krông Năng, tỉnh Đắk Lắk</mark>, thành lập ngày <strong>18/07/2012</strong> (QĐ số 1544/QĐ-UBND) và là điểm sáng giáo dục năng động của địa phương.</p>
-      <p class="quote">"Mỗi ngày đến trường là một ngày vui – Nơi ươm mầm tri thức tuổi trẻ Đắk Lắk."</p>
-      <p>Liên kết tra cứu: <a href="https://moet.gov.vn" target="_blank">Bộ GD&amp;ĐT</a> | <a href="https://gddt.daklak.gov.vn" target="_blank">Sở GD&amp;ĐT Đắk Lắk</a></p>
+      <h2>Giới thiệu về mái trường Tôn Đức Thắng</h2>
+      <p><strong>Trường THPT Số 1 Tôn Đức Thắng</strong> nằm tại trung tâm <mark>xã Tam Giang, huyện Krông Năng, tỉnh Đắk Lắk</mark>, được thành lập ngày <strong>18/07/2012</strong> theo Quyết định số 1544/QĐ-UBND của UBND tỉnh Đắk Lắk. Từ khóa học đầu tiên năm 2012 với 310 học sinh khối 10 giữa vùng đất giàu truyền thống hiếu học phía Đông Bắc Krông Năng, nhà trường đã từng bước xây dựng khuôn viên khang trang, rợp bóng cây xanh cùng hệ thống phòng học bộ môn, phòng máy Tin học và thư viện hiện đại.</p>
+      <p>Tự hào mang tên Chủ tịch Tôn Đức Thắng kính yêu, thầy và trò nhà trường luôn nỗ lực đổi mới phương pháp dạy học, đẩy mạnh ứng dụng công nghệ số và tổ chức nhiều sân chơi văn hóa, nghệ thuật, thể thao bổ ích — giúp mỗi thế hệ học sinh tự tin hoàn thiện tri thức lẫn nhân cách trước ngưỡng cửa trưởng thành.</p>
+      <p class="quote">"Mỗi ngày đến trường là một ngày vui – Nơi ươm mầm tri thức và chắp cánh ước mơ tuổi trẻ Krông Năng."</p>
+      <p>Cổng thông tin ngành: <a href="https://moet.gov.vn" target="_blank">Bộ Giáo dục &amp; Đào tạo</a> • <a href="https://gddt.daklak.gov.vn" target="_blank">Sở GD&amp;ĐT Đắk Lắk</a></p>
     </section>
 
     <section id="hoat-dong" class="card">
-      <h2>2. Mục tiêu &amp; Câu lạc bộ học đường</h2>
+      <h2>Định hướng giáo dục &amp; Câu lạc bộ học đường</h2>
       <div class="grid">
         <div>
-          <h3>Mục tiêu trọng tâm</h3>
+          <h3>Trọng tâm đào tạo</h3>
           <ol>
-            <li>Dạy học phát triển phẩm chất, năng lực (GDPT 2018).</li>
-            <li>Đẩy mạnh ứng dụng <em>Tin học &amp; Chuyển đổi số</em>.</li>
-            <li>Rèn kỹ năng sống và định hướng nghề nghiệp.</li>
+            <li>Phát triển toàn diện phẩm chất và năng lực học sinh theo chương trình mới.</li>
+            <li>Tăng cường thực hành <em>Tin học, ngoại ngữ và kỹ năng số</em>.</li>
+            <li>Đồng hành tư vấn tâm lý, hướng nghiệp sát với năng lực từng khối lớp.</li>
           </ol>
         </div>
         <div>
-          <h3>Câu lạc bộ tiêu biểu</h3>
+          <h3>Các câu lạc bộ sôi nổi</h3>
           <ul>
-            <li><strong>CLB Tin học:</strong> Thiết kế Web HTML/CSS, Python.</li>
-            <li><strong>CLB Văn nghệ &amp; Truyền thông:</strong> Sự kiện học đường.</li>
-            <li><strong>CLB Thể thao:</strong> Bóng đá, bóng chuyền, cầu lông.</li>
+            <li><strong>CLB Tin học trẻ:</strong> Thiết kế Web HTML/CSS, lập trình Python.</li>
+            <li><strong>CLB Văn nghệ &amp; Truyền thông:</strong> Hội diễn, phát thanh học đường.</li>
+            <li><strong>CLB Thể thao:</strong> Bóng đá, bóng chuyền, cầu lông, điền kinh.</li>
           </ul>
         </div>
       </div>
     </section>
 
     <section id="thong-tin" class="card">
-      <h2>3. Bảng thông tin tổng hợp</h2>
+      <h2>Thông tin tổng quan nhà trường</h2>
       <table>
         <thead>
-          <tr><th>STT</th><th>Hạng mục</th><th>Nội dung chi tiết</th></tr>
+          <tr><th>STT</th><th>Hạng mục</th><th>Thông tin chi tiết</th></tr>
         </thead>
         <tbody>
-          <tr><td>1</td><td>Địa chỉ</td><td>Xã Tam Giang, huyện Krông Năng, tỉnh Đắk Lắk</td></tr>
-          <tr><td>2</td><td>Ngày thành lập</td><td>18/07/2012 (Quyết định số 1544/QĐ-UBND)</td></tr>
-          <tr><td rowspan="2">3</td><td rowspan="2">Quy mô đào tạo</td><td>3 khối lớp: Khối 10, Khối 11, Khối 12</td></tr>
-          <tr><td>Các CLB ngoại khóa học thuật, nghệ thuật và thể thao</td></tr>
+          <tr><td>1</td><td>Đơn vị trực thuộc</td><td>Sở Giáo dục và Đào tạo tỉnh Đắk Lắk</td></tr>
+          <tr><td>2</td><td>Địa chỉ</td><td>Xã Tam Giang, huyện Krông Năng, tỉnh Đắk Lắk</td></tr>
+          <tr><td>3</td><td>Ngày thành lập</td><td>18/07/2012 (Quyết định số 1544/QĐ-UBND)</td></tr>
+          <tr><td rowspan="2">4</td><td rowspan="2">Quy mô &amp; Hoạt động</td><td>Đào tạo 3 khối THPT: Khối 10, Khối 11 và Khối 12</td></tr>
+          <tr><td>Phong trào văn nghệ 20/11, hội khỏe Phù Đổng và các CLB học thuật</td></tr>
         </tbody>
       </table>
     </section>
 
     <section id="hinh-anh" class="card">
-      <h2>4. Hoạt động nổi bật: Giai điệu tuổi hồng 20/11</h2>
+      <h2>Khoảnh khắc Hội thi "Giai điệu tuổi hồng" 20/11</h2>
       <figure>
         <img src="giai-dieu-tuoi-hong.jpg" alt="Tiết mục văn nghệ Giai điệu tuổi hồng chào mừng 20/11 của học sinh Trường THPT Số 1 Tôn Đức Thắng">
-        <figcaption>Tiết mục văn nghệ Hội thi "Giai điệu tuổi hồng" chào mừng ngày Nhà giáo Việt Nam 20/11</figcaption>
+        <figcaption>Tiết mục văn nghệ đặc sắc tại Hội thi "Giai điệu tuổi hồng" chào mừng ngày Nhà giáo Việt Nam 20/11</figcaption>
       </figure>
     </section>
 
@@ -127,12 +141,12 @@
       <div class="yt-wrap">
         <video src="ve-truong.mp4" controls preload="metadata"></video>
       </div>
-      <p class="yt-note">Bản đầy đủ trên YouTube: <a href="https://www.youtube.com/watch?v=npcJ3Mqc6OM" target="_blank">Về Trường THPT SỐ 1 TÔN ĐỨC THẮNG ↗</a></p>
+      <p class="yt-note">Xem video đầy đủ trên YouTube: <a href="https://www.youtube.com/watch?v=npcJ3Mqc6OM" target="_blank">Về Trường THPT SỐ 1 TÔN ĐỨC THẮNG ↗</a></p>
     </section>
 
     <section id="dang-ky" class="card">
-      <h2>5. Đăng ký tham gia Câu lạc bộ</h2>
-      <form onsubmit="alert('Đăng ký thành công! Cảm ơn bạn.'); return false;">
+      <h2>Đăng ký tham gia Câu lạc bộ</h2>
+      <form onsubmit="alert('Đã ghi nhận đăng ký tham gia CLB! Cảm ơn bạn.'); return false;">
         <div class="grid">
           <div>
             <label for="hoten">Họ và tên học sinh:</label>
@@ -143,7 +157,7 @@
             <input type="email" id="email" name="email" placeholder="hocsinh@gmail.com" required>
           </div>
           <div>
-            <label for="khoi">Khối lớp:</label>
+            <label for="khoi">Khối lớp hiện tại:</label>
             <select id="khoi" name="khoi">
               <option value="10">Khối 10</option>
               <option value="11">Khối 11</option>
@@ -151,7 +165,7 @@
             </select>
           </div>
           <div>
-            <label>Câu lạc bộ đăng ký:</label>
+            <label>Câu lạc bộ mong muốn tham gia:</label>
             <div class="checks">
               <label><input type="checkbox" name="clb" value="tin" checked> Tin học</label>
               <label><input type="checkbox" name="clb" value="van"> Văn nghệ</label>
